@@ -21,7 +21,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
   <img alt="Scoreboard. Meet the ghosts, one per featured project: tidewater, loom-ui, kiln, fieldnotes. High scores: 1,861 contributions, 249 active days, a 14-day streak, 21 on the best day (July 20), 3,673 stars, 1,830 followers, 12 years on GitHub. Bonus items, the languages: Rust 41%, TypeScript 24%, Go 16%, C 9%, Python 6%, Shell 4%." src="./assets/pacman-score-light.svg" width="100%">
 </picture>
-</p>
+</p>  
 
 <details>
 <summary><sub>How to read the board</sub></summary>
