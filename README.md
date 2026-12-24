@@ -3,7 +3,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
   <img alt="MILIND SURYAWANSHI: CyberSecurity Student. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 1,861 contributions on 249 active days; best day 21; longest streak 14 days." src="./assets/pacman-hero-light.svg" width="100%">
 </picture>
-</p>
+</p> 
 
 <p align="center"><b>MILIND SURYAWANSHI</b> · CyberSecurity Student</p>
 <p align="center"><a href="https://www.linkedin.com/in/milind-suryawanshi-0b190626b/"><img src="./assets/links/website.svg" alt="linkedin.com" height="28"></a> <a href="mailto:jimisuryawanshi@gmail.com"><img src="./assets/links/email.svg" alt="jimisuryawanshi@gmail.com" height="28"></a></p>
